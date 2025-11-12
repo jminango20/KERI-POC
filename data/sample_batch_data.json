@@ -1,0 +1,98 @@
+{
+  "batch_id": "DEMO-2024-001",
+  "producer": {
+    "name": "Sample Honey Farm",
+    "location": "California, USA",
+    "contact": "contact@samplehoneyfarm.com"
+  },
+  "honey_details": {
+    "type": "Wildflower",
+    "harvest_date": "2024-03-15",
+    "quantity": {
+      "value": 100,
+      "unit": "kg"
+    },
+    "harvest_location": "North Valley Apiaries",
+    "hive_ids": ["H-001", "H-002", "H-003", "H-004"]
+  },
+  "quality_metrics": {
+    "moisture_content": {
+      "value": 17.5,
+      "unit": "%",
+      "test_date": "2024-03-16",
+      "acceptable_range": "< 18.6%"
+    },
+    "ph_level": {
+      "value": 3.9,
+      "unit": "pH",
+      "test_date": "2024-03-16",
+      "acceptable_range": "3.5-5.5"
+    },
+    "color": {
+      "value": "Light Amber",
+      "pfund_scale": 45
+    },
+    "hmf_content": {
+      "value": 12,
+      "unit": "mg/kg",
+      "test_date": "2024-03-16",
+      "acceptable_range": "< 40 mg/kg"
+    }
+  },
+  "certifications": [
+    {
+      "type": "Organic Certification",
+      "certified": true,
+      "certifying_body": "USDA Organic",
+      "certificate_number": "ORG-2024-001",
+      "issue_date": "2024-01-15",
+      "expiration_date": "2025-01-15"
+    },
+    {
+      "type": "Lab Analysis",
+      "certified": true,
+      "certifying_body": "Honey Quality Labs Inc.",
+      "certificate_number": "LAB-2024-156",
+      "test_date": "2024-03-16",
+      "tests_performed": [
+        "Pesticide Screening",
+        "Heavy Metals Analysis",
+        "Antibiotic Residue Test",
+        "Pollen Analysis"
+      ]
+    }
+  ],
+  "processing": {
+    "extraction_date": "2024-03-16",
+    "extraction_method": "Cold Extraction",
+    "filtered": true,
+    "pasteurized": false,
+    "packaging_date": "2024-03-18"
+  },
+  "storage": {
+    "storage_temperature": {
+      "value": 20,
+      "unit": "°C"
+    },
+    "storage_humidity": {
+      "value": 60,
+      "unit": "%"
+    }
+  },
+  "traceability": {
+    "floral_sources": [
+      "Wildflower Mix",
+      "Clover",
+      "Dandelion"
+    ],
+    "geographic_origin": {
+      "latitude": 38.2975,
+      "longitude": -122.2869,
+      "radius_km": 5
+    },
+    "collection_period": {
+      "start": "2024-02-15",
+      "end": "2024-03-15"
+    }
+  }
+}
